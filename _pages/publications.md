@@ -123,7 +123,7 @@ Peng, Gupte, Eliopoulos, Ho, Mantri, Deng, **Jiang**, Lu, Läufer, Thiruvathukal
 
 ##### Peer Reviewed Conference Publications
 
-1. *Why Johnny Adopts Identity-Based Software Signing: A Usability Case Study of Sigstore*.  
+**1.** *Why Johnny Adopts Identity-Based Software Signing: A Usability Case Study of Sigstore*.<br>
 **Kalu**, Okorafor, Singla, Chen, Torres-Arias, and Davis.  
 [USENIX Security'26] USENIX Security Symposium, 2026.  
 <a href="{{ site.url }}/files/publications/USENIX26_Johnny_Sigstore.pdf"><i class="fas fa-file-pdf"></i></a>
@@ -141,7 +141,7 @@ Peng, Gupte, Eliopoulos, Ho, Mantri, Deng, **Jiang**, Lu, Läufer, Thiruvathukal
 }</code></pre>
 </details>
 
-2. *An Industry Interview Study of Software Signing for Supply Chain Security*.<br>
+**2.** *An Industry Interview Study of Software Signing for Supply Chain Security*.<br>
 **Kalu**, Singla, Okafor, Torres-Arias, and Davis.  
 [USENIX Security'25] USENIX Security Symposium, 2025.  
 <a href="{{ site.url }}/files/publications/USENIX25_SigningInterview.pdf"><i class="fas fa-file-pdf"></i></a>
@@ -163,7 +163,7 @@ Peng, Gupte, Eliopoulos, Ho, Mantri, Deng, **Jiang**, Lu, Läufer, Thiruvathukal
 }</code></pre>
 </details>
 
-3. *Signing in Four Public Software Package Registries: Quantity, Quality, and Influencing Factors*.<br>
+**3.** *Signing in Four Public Software Package Registries: Quantity, Quality, and Influencing Factors*.<br>
 Schorlemmer, **Kalu**, Chigges, Ko, Ishgair, Bagchi, and Davis.  
 [IEEE S&P '24] IEEE Symposium on Security and Privacy (SP) 2024, 1160–1178.  
 <a href="{{ site.url }}/files/publications/Signing_in_Four_Public_Software_Package_Registries_Quantity_Quality_and_Influencing_Factors.pdf"><i class="fas fa-file-pdf"></i></a>
@@ -187,7 +187,7 @@ Schorlemmer, **Kalu**, Chigges, Ko, Ishgair, Bagchi, and Davis.
 
 ##### Peer Reviewed Workshops/Other Peer Reviewed Publications
 
-1. *Model-Based Agentic Software Engineering*.<br>
+**1.** *Model-Based Agentic Software Engineering*.<br>
 Davis, **Kalu**, Peng, and Patil.<br>
 [JAWs 2'26] Journal Ahead Workshop 2, co-located with ASE 2026. Invited to submit an extended journal version.<br>
 <a href="{{ site.url }}/files/publications/JAWs26_Model_Based_Agentic_Software_Engineering.pdf" aria-label="Download Model-Based Agentic Software Engineering PDF"><i class="fas fa-file-pdf"></i></a>
@@ -205,7 +205,7 @@ Davis, **Kalu**, Peng, and Patil.<br>
 }</code></pre>
 </details>
 
-2. *ARMS: A Vision for Actor Reputation Metric Systems in the Open-Source Software Supply Chain*.<br>
+**2.** *ARMS: A Vision for Actor Reputation Metric Systems in the Open-Source Software Supply Chain*.<br>
 **Kalu**, Okorafor, Durak, Laine, Moreno, Torres-Arias, and Davis.<br>
 [ICSE JAWS'26] The First Journal Ahead Workshop, co-located with the 2026 International Conference on Software Engineering. Recommended for journal extension.<br>
 <a href="{{ site.url }}/files/publications/ICSE-JAWS26_ARMS.pdf"><i class="fas fa-file-pdf"></i></a>
@@ -224,7 +224,7 @@ Davis, **Kalu**, Peng, and Patil.<br>
 }</code></pre>
 </details>
 
-3. *Operationalizing Research Software for Supply Chain Security*.<br>
+**3.** *Operationalizing Research Software for Supply Chain Security*.<br>
 **Kalu**, Rattan, Schorlemmer, Thiruvathukal, Carver, and Davis.<br>
 [ICSE JAWS'26] The First Journal Ahead Workshop, co-located with the 2026 International Conference on Software Engineering.<br>
 <a href="{{ site.url }}/files/publications/ICSE-JAWS26_Operationalizing_Research_Software.pdf"><i class="fas fa-file-pdf"></i></a>
@@ -243,7 +243,7 @@ Davis, **Kalu**, Peng, and Patil.<br>
 }</code></pre>
 </details>
 
-4. *How Do Agents Perform Code Optimization? An Empirical Study*.<br>
+**4.** *How Do Agents Perform Code Optimization? An Empirical Study*.<br>
 Peng, Zhong, Méndez, **Kalu**, and Davis.<br>
 [MSR Mining'26] Proceedings of the 23rd International Conference on Mining Software Repositories, Mining Challenge track.<br>
 <a href="{{ site.url }}/files/publications/MSR26_How_Do_Agents_Perform_Code_Optimization.pdf"><i class="fas fa-file-pdf"></i></a>
@@ -261,7 +261,7 @@ Peng, Zhong, Méndez, **Kalu**, and Davis.<br>
 }</code></pre>
 </details>
 
-5. *Establishing Provenance Before Coding: Traditional and Next-Generation Software Signing*.<br>
+**5.** *Establishing Provenance Before Coding: Traditional and Next-Generation Software Signing*.<br>
 Schorlemmer, Burmane, **Kalu**, Torres-Arias, and Davis.  
 IEEE Security & Privacy, 2025.  
 <a href="{{ site.url }}/files/publications/Establishing_Provenance_Before_Coding_Traditional_and_Next-Generation_Software_Signing.pdf"><i class="fas fa-file-pdf"></i></a>
@@ -284,7 +284,7 @@ IEEE Security & Privacy, 2025.
 }</code></pre>
 </details>
 
-6. *Recommending Pre-Trained Models for IoT Devices*.<br>
+**6.** *Recommending Pre-Trained Models for IoT Devices*.<br>
 Patil, Jiang, Peng, Lugo, **Kalu**, LeBlanc, Smith, Heo, Aou, and Davis.  
 Proceedings of the 7th International Workshop on Software Engineering Research & Practices for the Internet of Things (SERP4IoT) 2025.  
 <a href="{{ site.url }}/files/publications/Recommending_Pre-Trained_Models_for_IoT_Devices.pdf"><i class="fas fa-file-pdf"></i></a>
@@ -306,7 +306,7 @@ Proceedings of the 7th International Workshop on Software Engineering Research &
 }</code></pre>
 </details>
 
-7. *An Empirical Study on Using Large Language Models to Analyze Software Supply Chain Security Failures*.<br>
+**7.** *An Empirical Study on Using Large Language Models to Analyze Software Supply Chain Security Failures*.<br>
 Singla, Anandayuvaraj, **Kalu**, Schorlemmer, and Davis.  
 [SCORED '23] Proceedings of the 2023 Workshop on Software Supply Chain Offensive Research and Ecosystem Defenses.  
 <a href="{{ site.url }}/files/publications/SCORED23_LLMFailures.pdf"><i class="fas fa-file-pdf"></i></a>
@@ -330,7 +330,7 @@ Singla, Anandayuvaraj, **Kalu**, Schorlemmer, and Davis.
 </details>
 
 
-8. *Reflecting on the Use of the Policy-Process-Product Theory in Empirical Software Engineering*.<br>
+**8.** *Reflecting on the Use of the Policy-Process-Product Theory in Empirical Software Engineering*.<br>
 **Kalu**, Schorlemmer, Chen, Robinson, Kocinare, and Davis.  
 [ESEC/FSE '23] Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering, 2023.  
 <a href="{{ site.url }}/files/publications/FSE23_PolicyProcessProduct.pdf"><i class="fas fa-file-pdf"></i></a>
@@ -356,7 +356,7 @@ Singla, Anandayuvaraj, **Kalu**, Schorlemmer, and Davis.
 
 ## Preprints and Technical Reports
 
-1. *Reproducibility is Not Enough: Artifact Verifiability in Decentralized-Build Package Ecosystems*.<br>
+**1.** *Reproducibility is Not Enough: Artifact Verifiability in Decentralized-Build Package Ecosystems*.<br>
 Solarin, **Kalu**, Davis, and Amusuo.<br>
 arXiv:2608.18180, 2026. Under review.<br>
 <a href="{{ site.url }}/files/publications/TR_Artifact_Verifiability_Decentralized_Builds.pdf" aria-label="Download Reproducibility is Not Enough PDF"><i class="fas fa-file-pdf"></i></a>
@@ -374,7 +374,7 @@ arXiv:2608.18180, 2026. Under review.<br>
 }</code></pre>
 </details>
 
-2. *How Do Coding Agents Optimize Software and Report Performance Validation? A Large-Scale Empirical Study of Open-Source Pull Requests*.<br>
+**2.** *How Do Coding Agents Optimize Software and Report Performance Validation? A Large-Scale Empirical Study of Open-Source Pull Requests*.<br>
 Peng, Calvo, **Kalu**, and Davis.<br>
 arXiv:2610.03969, 2026. Extended version of MSR-Mining'26; under review at Empirical Software Engineering.<br>
 <a href="{{ site.url }}/files/publications/TR_Coding_Agents_Performance_Validation.pdf" aria-label="Download How Do Coding Agents Optimize Software PDF"><i class="fas fa-file-pdf"></i></a>
@@ -392,7 +392,7 @@ arXiv:2610.03969, 2026. Extended version of MSR-Mining'26; under review at Empir
 }</code></pre>
 </details>
 
-3. *Identity-Based Signing Shifts, Not Solves, Usability: Evidence from Five Identity-Based Signing Ecosystems*.<br>
+**3.** *Identity-Based Signing Shifts, Not Solves, Usability: Evidence from Five Identity-Based Signing Ecosystems*.<br>
 **Kalu**, Tran, Torres-Arias, Jeong, and Davis.<br>
 arXiv:2603.17133, 2026. Under review at ACM Transactions on Software Engineering and Methodology.<br>
 <a href="{{ site.url }}/files/publications/TR_Identity_Based_Signing_Shifts_Not_Solves_Usability.pdf" aria-label="Download Identity-Based Signing Shifts, Not Solves, Usability PDF"><i class="fas fa-file-pdf"></i></a>
@@ -410,7 +410,7 @@ arXiv:2603.17133, 2026. Under review at ACM Transactions on Software Engineering
 }</code></pre>
 </details>
 
-4. *Why Software Signing (Still) Matters: Trust Boundaries in the Software Supply Chain*.<br>
+**4.** *Why Software Signing (Still) Matters: Trust Boundaries in the Software Supply Chain*.<br>
 **Kalu** and Davis.<br>
 arXiv preprint arXiv:2510.04964, 2025.<br>
 <a href="{{ site.url }}/files/publications/TR_Why_Software_Signing_Still_Matters.pdf"><i class="fas fa-file-pdf"></i></a>
@@ -428,7 +428,7 @@ arXiv preprint arXiv:2510.04964, 2025.<br>
 }</code></pre>
 </details>
 
-5. *A Guide to Stakeholder Analysis for Cybersecurity Researchers*.<br>
+**5.** *A Guide to Stakeholder Analysis for Cybersecurity Researchers*.<br>
 Davis, Chen, Peng, Amusuo, and **Kalu**.<br>
 arXiv preprint arXiv:2508.14796, 2025.<br>
 <a href="{{ site.url }}/files/publications/TR_Stakeholder_Analysis_Cybersecurity_Researchers.pdf"><i class="fas fa-file-pdf"></i></a>
