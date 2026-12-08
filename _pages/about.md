@@ -26,9 +26,13 @@ Highlights
 
 **September 2026:** On September 18, I gave an invited talk, _"Bridging Provenance and Actor Reputation in Software Supply Chains"_, at the Secure Software Supply Chain Center (S3C2) quarterly research meeting at North Carolina State University, at the invitation of Prof. Laurie Williams.
 
-**August 2026:** I presented our paper, _"[Why Johnny Adopts Identity-Based Software Signing: A Usability Case Study of Sigstore](https://www.usenix.org/conference/usenixsecurity26/presentation/kalu)"_, at USENIX Security 2026 in Baltimore.
+**August 2026:**
+- I presented our paper, _"[Why Johnny Adopts Identity-Based Software Signing: A Usability Case Study of Sigstore](https://www.usenix.org/conference/usenixsecurity26/presentation/kalu)"_, at USENIX Security 2026 in Baltimore.
+- I was invited to the invitation-only Pre-USENIX Security Workshop at Johns Hopkins University on August 11 in Baltimore.
 
-**July 2026:** I was invited to review for the _Computer Standards & Interfaces_ journal.
+**July 2026:**
+- I was selected to participate in the [GREPSEC VII Workshop](https://www.usenix.org/conference/grepsecvii), held alongside USENIX Security 2026.
+- I was invited to review for the _Computer Standards & Interfaces_ journal.
 
 **May 2026:** I will serve on the **ACM SCORED 2026 Conference PC**.
 
